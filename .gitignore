@@ -1,0 +1,33 @@
+# Variáveis de ambiente (NUNCA comitar!)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+
+# Virtual environment (gerenciado pelo uv)
+.venv/
+venv/
+env/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# uv
+# uv.lock deve ser commitado para garantir reprodutibilidade
+# .python-version é gerado pelo uv e pode ser commitado
